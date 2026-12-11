@@ -22,6 +22,10 @@
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<!-- One anonymous count that this page was opened, for the visitor counter on sletchersystems.com/work.
+     It sends a random tab id, the time and "git", and nothing else: no progress, no answers, nothing you type.
+     The footer says so in words. Source: https://www.sletchersystems.com/beacon.js -->
+<script src="https://www.sletchersystems.com/beacon.js" data-site="git" defer></script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -564,8 +568,8 @@ img{max-width:100%}
     </div>
     <p style="font-size:.82rem;color:var(--ink-3);margin-top:.6rem">A progress code is one line
     of text that carries your ticks, quiz answers, practical record and badges. Paste it into this
-    page on another computer. There's no account and no server: nothing you do here leaves your
-    browser.</p>
+    page on another computer. There's no account and no server for your progress: nothing you do
+    here leaves your browser.</p>
   </section>
 
   <!-- ===== SIMULATOR ===== -->
@@ -912,6 +916,11 @@ img{max-width:100%}
     <div style="max-width:68ch">
       <p><strong>Git From Zero</strong>: a solo walkthrough. No account, no server, no tracking.
       Your progress and settings live in this browser only and are never sent anywhere.</p>
+      <p style="margin-top:.5rem">The only thing this page reports is that it was opened: one
+      anonymous count for the visitor counter on
+      <a href="https://www.sletchersystems.com/work">sletchersystems.com</a>, with nothing about you
+      and nothing about what you did here. It keeps one random number in this tab so a reload is not
+      counted twice, and forgets it when the tab closes.</p>
       <p style="margin-top:.5rem">Command output was captured from a real repository rather than
       written from memory, including the conflict markers, whose sides really do swap between a
       merge and a rebase. Install instructions verified against
