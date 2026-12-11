@@ -86,17 +86,25 @@ it carried the quiz and the practical, and refuse anything that isn't one.
 ## Built with
 
 Nothing. Hand-written HTML, CSS and vanilla JavaScript in a single file. The only external
-request is to Google Fonts; block it and the page falls back to system fonts and still works.
+requests are Google Fonts (block it and the page falls back to system fonts and still works)
+and one anonymous page-open count, below.
 
 ## Privacy
 
-No accounts, no analytics, no tracking, no database, no server-side anything. Your progress,
+No accounts, no tracking, no database, no server-side anything. Your progress,
 quiz answers, practical, badges, chosen OS and theme are kept in your own browser's
 `localStorage` and never leave your machine. If your browser blocks site storage, the page says
 so and everything still works, you just don't get progress saved.
 
 To carry it all to another browser, copy your progress code and paste it there. The code *is*
 the progress, written out, so there is nowhere else it is kept.
+
+The one thing the page reports is that it was opened, for the visitor counter on
+[sletchersystems.com/work](https://www.sletchersystems.com/work):
+[`beacon.js`](https://www.sletchersystems.com/beacon.js) sends a random id kept in the tab's
+`sessionStorage` (so a reload is not counted twice), the time, and `git`. Nothing about you and
+nothing about what you did here. The id is gone when the tab closes. Block the script and the
+course works exactly the same.
 
 ## Teaching it to someone else
 
